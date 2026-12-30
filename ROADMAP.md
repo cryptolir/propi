@@ -15,6 +15,7 @@ about a real building, resident or vendor.
 | 4 | Financial Oversight | Invoice monitoring | Find duplicate charges, discrepancies and unusual expenses | To decide | Idea |
 | 5 | Board Governance | Decision tracking | Track board approvals, responsibilities and open decisions | To decide | Idea |
 | 6 | Board Communication | Shared updates and notices | A board member tells Propi in chat what happened, and everyone on the board gets notified | To decide | Idea |
+| 7 | Board Governance | Institutional knowledge and board continuity ([issue #4](https://github.com/cryptolir/propi/issues/4)) | Keep a searchable history of decisions, commitments and documents, brief incoming board members, answer questions with sources, flag missing information, with board-controlled access | High (suggested) | Idea |
 
 **Status:** Idea → Planned → Building → Live.
 
