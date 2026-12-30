@@ -14,6 +14,7 @@ about a real building, resident or vendor.
 | 3 | Compliance & Permits | Permit expiration monitoring | Watch expiry dates and notify the board ahead of time | To decide | Idea |
 | 4 | Financial Oversight | Invoice monitoring | Find duplicate charges, discrepancies and unusual expenses | To decide | Idea |
 | 5 | Board Governance | Decision tracking | Track board approvals, responsibilities and open decisions | To decide | Idea |
+| 6 | Board Communication | Shared updates and notices | A board member tells Propi in chat what happened, and everyone on the board gets notified | To decide | Idea |
 
 **Status:** Idea → Planned → Building → Live.
 
