@@ -9,7 +9,7 @@ about a real building, resident or vendor.
 
 | # | Category | Proposed feature | What the Agent does | Priority | Status |
 |---|---|---|---|---|---|
-| 1 | Maintenance & Repairs | Roof leak management | Track repairs, contractor performance and warranties | To decide | Idea |
+| 1 | Maintenance & Repairs | Roof leak management | Track repairs, contractor performance and warranties. When an issue comes up: ask for the contract to be uploaded, go over the warranty, and open a task with steps for members or the property manager to check off, closed when done | To decide | Idea |
 | 2 | Resident Communication | Inspection notices | Prepare notices, track distribution and inspection dates | To decide | Idea |
 | 3 | Compliance & Permits | Permit expiration monitoring | Watch expiry dates and notify the board ahead of time | To decide | Idea |
 | 4 | Financial Oversight | Invoice monitoring | Find duplicate charges, discrepancies and unusual expenses | To decide | Idea |
